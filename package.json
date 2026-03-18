@@ -1,0 +1,51 @@
+{
+  "name": "bookstore-automation-framework-macias",
+  "version": "1.0.0",
+  "description": "Reusable Playwright automation framework for UI and API testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=ui",
+    "test:api": "playwright test --project=api",
+    "test:smoke": "playwright test --grep \"@smoke\"",
+    "test:regression": "playwright test --grep \"@regression\"",
+    "test:critical": "playwright test --grep \"@critical\"",
+    "test:bug-hunting": "playwright test --grep \"@bug-hunting\"",
+    "test:api:smoke": "playwright test tests/api/books.api.smoke.spec.ts",
+    "test:api:regression": "playwright test tests/api/regression",
+    "test:api:known-bugs": "playwright test tests/api/known-bugs",
+    "test:api:bug-hunting": "playwright test tests/api/bug-hunting",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "health-check": "ts-node scripts/health-check.ts",
+    "seed-db": "ts-node scripts/seed-db.ts",
+    "classify-failures": "ts-node scripts/classify-failures.ts",
+    "docker:test": "docker-compose run --rm tests",
+    "report": "playwright show-report",
+    "report:allure:generate": "allure generate allure-results --clean -o allure-report",
+    "report:allure:open": "allure open allure-report",
+    "report:allure": "npm run report:allure:generate && npm run report:allure:open"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "qa",
+    "framework"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.68",
+    "@playwright/test": "^1.58.2",
+    "allure-commandline": "^2.37.0",
+    "allure-playwright": "^3.6.0",
+    "dotenv": "^17.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Playwright output
+playwright-report/
+test-results/
+blob-report/
+
+# Test metrics
+test-metrics/
+
+# Failure reports
+failure-report.md
+
+# Allure output
+allure-results/
+allure-report/
+allure-history/
+
+# TypeScript build output
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
