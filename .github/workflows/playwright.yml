@@ -419,7 +419,7 @@ jobs:
             allure-history-main-
 
       - name: Generate Allure report
-        uses: simple-elf/allure-report-action@v1.7
+        uses: simple-elf/allure-report-action@v1.13
         with:
           allure_results: allure-results-all
           allure_report: allure-report
